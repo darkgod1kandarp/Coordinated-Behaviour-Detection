@@ -1,0 +1,10 @@
+data/
+outputs/
+notebooks/
+*.docx
+*.md
+prompts.txt
+transcript.txt
+__pycache__/
+*.pyc
+.git/
